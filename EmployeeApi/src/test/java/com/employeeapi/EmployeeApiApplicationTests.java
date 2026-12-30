@@ -1,10 +1,10 @@
-package com.pagination_topic;
+package com.employeeapi;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class PaginationTopicApplicationTests {
+class EmployeeApiApplicationTests {
 
 	@Test
 	void contextLoads() {

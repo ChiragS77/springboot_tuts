@@ -1,15 +1,14 @@
-package com.pagination_topic;
+package com.employeeapi;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class PaginationTopicApplication {
+public class EmployeeApiApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(PaginationTopicApplication.class, args);
-		System.out.println("Run Successfully >>>>>>>");
-
+		SpringApplication.run(EmployeeApiApplication.class, args);
+		System.out.println("APPLICATION_ STARTED_ SUCCESSFULLY_ >>>>>>>>");
 	}
 
 }
